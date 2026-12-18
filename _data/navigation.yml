@@ -10,7 +10,7 @@
 main:
   
   - title: "Home"
-    url: //
+    url: /Home/
   
   - title: "Publications"
     url: /publications/
