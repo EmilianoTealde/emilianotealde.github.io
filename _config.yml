@@ -12,8 +12,8 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Emiliano Tealde / emilianotealde.github.io"
 title_separator          : "-"
 name                     : &name "Emiliano Tealde"
-description              : &description "Your Name's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
-url                      : https://academicpages.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
+description              : &description "I am Associate Professor at the Department of Economics and Business of the Universidad Católica del Uruguay. My main area of interest is the economics of crime. You can contact me at emiliano.tealde@ucu.edu.uy."   # Update this with a general description of your site, this is the default if not overridden by a page
+url                      : https://emilianotealde.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "academicpages/academicpages.github.io"
