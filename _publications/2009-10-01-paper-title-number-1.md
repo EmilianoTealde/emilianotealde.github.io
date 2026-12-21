@@ -7,7 +7,7 @@ excerpt: 'This paper studies the effect of the Law of Employer Criminal Liabilit
 date: 2026-01-01
 venue: 'World Development'
 slidesurl: 'https://academicpages.github.io/files/slides1.pdf'
-paperurl: 'https://academicpages.github.io/files/Labour_Law_and_Workplace_Injuries.pdf'
+paperurl: 'https://academicpages.github.io/files/paper4.pdf'
 bibtexurl: 'https://academicpages.github.io/files/bibtex1.bib'
 citation: 'Piñeiro, Rosemblatt, and Tealde (2026). &quot;Labour Law and Workplace Injuries&quot;, <i>World Development</i>. 200(4).'
 ---
