@@ -1,5 +1,5 @@
 ---
-title: "Recidivism, Labor Markets, and Prison Conditions: Evidence from Uruguay✩"
+title: "Recidivism, Labor Markets, and Prison Conditions: Evidence from Uruguay"
 collection: publications
 category: manuscripts
 permalink: /publication/recidivism
