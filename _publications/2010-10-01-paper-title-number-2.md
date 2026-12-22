@@ -8,3 +8,6 @@ date: 2027-01-01
 venue: 'The Journal of Comparative Politics'
 paperurl: 'https://emilianotealde.github.io/files/paper2.pdf'
 ---
+**Abstract**
+
+{{ page.excerpt }}
