@@ -41,3 +41,7 @@
 .archive__item-title a {
   text-decoration: none !important;
 }
+
+html:not([data-theme="dark"]) .archive__item-title a {
+  color: #000080 !important;
+}
