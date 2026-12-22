@@ -1,5 +1,5 @@
 ---
-title: "Intervening public spaces by subtraction: A randomised controlled trial in Montevideo, Uruguay"
+title: "Intervening public spaces by subtraction"
 collection: publications
 category: manuscripts
 permalink: /publication/2024-02-17-paper-title-number-4
