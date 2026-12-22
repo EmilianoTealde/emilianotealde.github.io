@@ -36,3 +36,8 @@
     "layout/archive",
     "layout/sidebar"
 ;
+
+.archive__item-title,
+.archive__item-title a {
+  text-decoration: none !important;
+}
