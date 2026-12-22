@@ -26,11 +26,10 @@ author:
   avatar           : "foto.jpeg"
   name             : "Emiliano Tealde"
   pronouns         : # example: "she/her"  
-  bio              : "I am Associate Professor at the Department of Economics and Business of the Universidad Católica del Uruguay. My main area of interest is the economics of crime. You can contact me at emiliano.tealde@ucu.edu.uy."
+  bio              : ""
   location         : "Montevideo, Uruguay"
   employer         : "Universidad Católica del Uruguay"
   uri              : # URL
-  email            : "emiliano.tealde@ucu.edu.uy" 
 
   # Academic websites
   academia         : # URL
@@ -41,20 +40,19 @@ author:
   orcid            : "https://orcid.org/0000-0003-3780-6852."
   semantic         : # URL
   ssrn             : # URL
-  pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
 
 
   # Repositories and software development
   bitbucket        : # Username - Update with your username on the site
   codepen          : # Username
   dribbble         : # Username
-  github           : "academicpages"
+  github           : # URL - "academicpages"
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
   # Social media
   artstation       : # Username
-  bluesky          : "bsky.app" # Replace this with you Bluesky username
+  bluesky          : # URL - "bsky.app" # Replace this with you Bluesky username
   facebook         : # Username
   flickr           : # Username
   foursquare       : # Username
